@@ -1,0 +1,14 @@
+⚡ Load Balancing Algorithms Simplified for Cloud & DevOps Engineers.
+ 
+ In modern systems, load balancing isn’t just about distributing traffic it’s about efficiency, performance, and resilience.
+ 
+ Here are the 8 key algorithms you should know 👇
+ 
+ 1️⃣ Round Robin – Sends requests one by one to each server in order.
+ 2️⃣ Least Connections – Chooses the server with the fewest active connections.
+ 3️⃣ Weighted Round Robin – Distributes based on server capacity (weight).
+ 4️⃣ Weighted Least Connections – Considers both connections & server capacity.
+ 5️⃣ IP Hash – Routes based on client IP for sticky sessions.
+ 6️⃣ Least Response Time – Picks the fastest server (lowest latency).
+ 7️⃣ Random – Selects a random server (simple but sometimes effective).
+ 8️⃣ Least Bandwidth – Directs to the server using the least network bandwidth
